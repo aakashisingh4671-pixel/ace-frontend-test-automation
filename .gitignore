@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Playwright generated runtime artifacts (keep Markdown reports & submission-evidence)
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/reports/html-report/
+/reports/test-results.json
+/screenshots/
+
+# Environment Variables & Secrets
+.env
+.env.local
+.env.*.local
+
+# OS & Debug generated files
+.DS_Store
+Thumbs.db
+*.log
