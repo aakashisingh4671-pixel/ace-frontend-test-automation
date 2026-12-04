@@ -11,9 +11,10 @@ This document enables any engineer or AI agent in a fresh Antigravity session to
 - **Original Local Clone:** `C:\Users\aakas\.gemini\antigravity\scratch\ajrasakha` (`main`, commit `3868236f48e71af76e94cb77bd72d772478c7e8e`)
 - **Testing Framework Directory:** `C:\Users\aakas\.gemini\antigravity\scratch\ace-frontend-testing`
 - **Running Original Frontend URL:** `http://localhost:5173` (served via `vite preview --port 5173 --strictPort`)
-- **Personal GitHub Repository URL:** `https://github.com/aakashisingh4671-pixel/ace-frontend-test-automation.git`
+- **Personal GitHub Repository URL:** `https://github.com/aakashisingh4671-pixel/ace-frontend-test-automation` *(Currently Public on GitHub — switch to Private in GitHub Settings → Danger Zone if private visibility is required)*
 - **Local Git Author (Repo-Scoped):** `Aakashi Singh <aakashisingh4671-pixel@users.noreply.github.com>`
-- **Local Git Branch & Initial Commit:** `main` (commit `4c990dd`, updated with `PROJECT-TRACKER.md` handover commit)
+- **Git Branch & Verified Pushed Commits:** `main` (`4c990dd`, `df0f2d9`)
+- **GitHub Actions CI Run:** `https://github.com/aakashisingh4671-pixel/ace-frontend-test-automation/actions/runs/47338877880` (`9m 13s` — Steps 1–9 & artifact uploads 11–12 passed; Step 10 exited 1 as expected from catching genuine Ajrasakha defects `AJR-BUG-001`–`003`; uploaded `playwright-html-report` `52.3 MB` & `playwright-failure-artifacts` `53.9 MB`)
 
 ---
 
@@ -72,7 +73,5 @@ npm run report
 ---
 
 ## 6. Remaining Tasks
-1. Authenticate Git Credential Manager in an interactive PowerShell window (`git credential-manager github login` or `git push -u origin main`) using personal account `aakashisingh4671-pixel`.
-2. Push `main` to `https://github.com/aakashisingh4671-pixel/ace-frontend-test-automation.git`.
-3. Verify the GitHub Actions workflow run under `https://github.com/aakashisingh4671-pixel/ace-frontend-test-automation/actions`.
-4. Optional: Supply live staging `DB_URL`, Firebase credentials, and `SARVAM_API_KEY` if full backend + AI LangGraph E2E testing is later authorized.
+1. **Recommended:** Switch `https://github.com/aakashisingh4671-pixel/ace-frontend-test-automation` visibility from **Public** to **Private** in GitHub Repository Settings if private submission is required.
+2. Optional: Supply live staging `DB_URL`, Firebase credentials, and `SARVAM_API_KEY` if full backend + AI LangGraph E2E testing is later authorized.
