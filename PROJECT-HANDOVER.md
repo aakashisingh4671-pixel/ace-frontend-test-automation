@@ -11,7 +11,9 @@ This document enables any engineer or AI agent in a fresh Antigravity session to
 - **Original Local Clone:** `C:\Users\aakas\.gemini\antigravity\scratch\ajrasakha` (`main`, commit `3868236f48e71af76e94cb77bd72d772478c7e8e`)
 - **Testing Framework Directory:** `C:\Users\aakas\.gemini\antigravity\scratch\ace-frontend-testing`
 - **Running Original Frontend URL:** `http://localhost:5173` (served via `vite preview --port 5173 --strictPort`)
-- **Target Personal GitHub Repo Name:** `ace-frontend-test-automation` (local Git initialized; pending user approval & auth to create remote and push)
+- **Personal GitHub Repository URL:** `https://github.com/aakashisingh4671-pixel/ace-frontend-test-automation.git`
+- **Local Git Author (Repo-Scoped):** `Aakashi Singh <aakashisingh4671-pixel@users.noreply.github.com>`
+- **Local Git Branch & Initial Commit:** `main` (commit `4c990dd`, updated with `PROJECT-TRACKER.md` handover commit)
 
 ---
 
@@ -63,13 +65,14 @@ npm run report
 - **HTML Report:** `reports/html-report/index.html`
 - **JSON Results:** `reports/test-results.json`
 - **Failure Traces & Screenshots:** `test-results/*/trace.zip`
-- **Submission Evidence Screenshots:** `submission-evidence/`
-- **Documentation Suite:** `README.md`, `PROJECT-RECOVERY-STATUS.md`, `reports/BUG-REPORT.md`, `reports/TEST-EXECUTION-REPORT.md`, `reports/TEST-CASE-CATALOGUE.md`, `reports/FINAL-PROJECT-SUMMARY.md`, `reports/ORIGINAL-APP-INTEGRATION.md`, `reports/MOCK-VS-ORIGINAL-TESTING.md`, `reports/CONTRIBUTION-SUMMARY.md`
+- **Submission Evidence Screenshots:** `submission-evidence/` (11 verified captures)
+- **Documentation Suite:** `README.md`, `PROJECT-TRACKER.md`, `PROJECT-RECOVERY-STATUS.md`, `PROJECT-HANDOVER.md`, `reports/BUG-REPORT.md`, `reports/TEST-EXECUTION-REPORT.md`, `reports/TEST-CASE-CATALOGUE.md`, `reports/FINAL-PROJECT-SUMMARY.md`, `reports/ORIGINAL-APP-INTEGRATION.md`, `reports/MOCK-VS-ORIGINAL-TESTING.md`, `reports/CONTRIBUTION-SUMMARY.md`
 - **GitHub Actions CI:** `.github/workflows/playwright.yml`
 
 ---
 
-## 6. Remaining Tasks for User
-1. Configure local Git identity (`git config --global user.name` / `user.email`) and GitHub authentication (`gh auth login` or HTTPS PAT).
-2. Create private GitHub repository `ace-frontend-test-automation`, commit `ace-frontend-testing`, and push to trigger the first live GitHub Actions CI run.
-3. Optional: Supply live staging `DB_URL`, Firebase credentials, and `SARVAM_API_KEY` if full backend + AI LangGraph E2E testing is later authorized.
+## 6. Remaining Tasks
+1. Authenticate Git Credential Manager in an interactive PowerShell window (`git credential-manager github login` or `git push -u origin main`) using personal account `aakashisingh4671-pixel`.
+2. Push `main` to `https://github.com/aakashisingh4671-pixel/ace-frontend-test-automation.git`.
+3. Verify the GitHub Actions workflow run under `https://github.com/aakashisingh4671-pixel/ace-frontend-test-automation/actions`.
+4. Optional: Supply live staging `DB_URL`, Firebase credentials, and `SARVAM_API_KEY` if full backend + AI LangGraph E2E testing is later authorized.
